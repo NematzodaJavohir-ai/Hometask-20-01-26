@@ -1,0 +1,14 @@
+C:\Users\j7\OneDrive\Desktop\C#\Hometask Colections\bin\Debug\net9.0\Hometask Colections.exe
+C:\Users\j7\OneDrive\Desktop\C#\Hometask Colections\bin\Debug\net9.0\Hometask Colections.deps.json
+C:\Users\j7\OneDrive\Desktop\C#\Hometask Colections\bin\Debug\net9.0\Hometask Colections.runtimeconfig.json
+C:\Users\j7\OneDrive\Desktop\C#\Hometask Colections\bin\Debug\net9.0\Hometask Colections.dll
+C:\Users\j7\OneDrive\Desktop\C#\Hometask Colections\bin\Debug\net9.0\Hometask Colections.pdb
+C:\Users\j7\OneDrive\Desktop\C#\Hometask Colections\obj\Debug\net9.0\Hometask Colections.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\j7\OneDrive\Desktop\C#\Hometask Colections\obj\Debug\net9.0\Hometask Colections.AssemblyInfoInputs.cache
+C:\Users\j7\OneDrive\Desktop\C#\Hometask Colections\obj\Debug\net9.0\Hometask Colections.AssemblyInfo.cs
+C:\Users\j7\OneDrive\Desktop\C#\Hometask Colections\obj\Debug\net9.0\Hometask Colections.csproj.CoreCompileInputs.cache
+C:\Users\j7\OneDrive\Desktop\C#\Hometask Colections\obj\Debug\net9.0\Hometask Colections.dll
+C:\Users\j7\OneDrive\Desktop\C#\Hometask Colections\obj\Debug\net9.0\refint\Hometask Colections.dll
+C:\Users\j7\OneDrive\Desktop\C#\Hometask Colections\obj\Debug\net9.0\Hometask Colections.pdb
+C:\Users\j7\OneDrive\Desktop\C#\Hometask Colections\obj\Debug\net9.0\Hometask Colections.genruntimeconfig.cache
+C:\Users\j7\OneDrive\Desktop\C#\Hometask Colections\obj\Debug\net9.0\ref\Hometask Colections.dll
